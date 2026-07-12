@@ -4,3 +4,9 @@ release/
 .vscode/c_cpp_properties.json
 .vscode/launch.json
 .vscode/ipch
+
+# macOS
+.DS_Store
+
+# Build artifacts
+bin/
